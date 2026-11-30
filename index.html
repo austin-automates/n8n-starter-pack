@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>n8n AI Automation Starter Pack: 4 working n8n workflows for $29</title>
+<meta name="description" content="Four importable n8n workflows for small businesses: AI lead scoring, AI inbox triage, Stripe/Gumroad to Airtable sync, and appointment reminders. Sample data and a 10-page setup guide. $29 one-time.">
+<meta property="og:title" content="n8n AI Automation Starter Pack">
+<meta property="og:description" content="Four working n8n workflows for lead intake, inbox triage, sales tracking and appointment reminders. $29 one-time.">
+<meta property="og:image" content="https://austin-automates.github.io/n8n-starter-pack/img/ai-inbox-triage.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">By Austin Broyles · AI agents and n8n automations for small businesses</p>
+    <h1>n8n AI Automation Starter Pack</h1>
+    <p class="lede">Four working n8n workflows for the repetitive parts of running a small business: lead intake, inbox triage, sales tracking and appointment reminders. Import them, connect your accounts, and adjust them to fit.</p>
+    <a class="btn" href="https://buy.stripe.com/dRm00i63j8OG43n2Cu5gc00">Get the pack for $29</a><span class="price-note">One-time download</span>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>What's inside</h2>
+    <div class="grid cards">
+      <div class="card">
+        <img src="img/ai-lead-scoring.png" alt="AI lead scoring workflow: webhook, AI score, Airtable, Slack alert" loading="lazy">
+        <div class="body"><h3>AI lead scoring</h3><p>A form submission hits a webhook. An AI agent scores the lead from 1 to 10 and saves it to Airtable, and hot leads are posted to Slack right away. If the AI reply can't be read, the lead is still saved and flagged for review.</p></div>
+      </div>
+      <div class="card">
+        <img src="img/ai-inbox-triage.png" alt="AI inbox triage workflow: Gmail, AI categorize and draft, Gmail draft, Slack alert" loading="lazy">
+        <div class="body"><h3>AI inbox triage</h3><p>New Gmail messages are sorted into urgent, sales lead, support, billing or spam, and a reply is drafted in the same thread. Drafts are never sent automatically. Urgent mail is posted to Slack, and an Airtable log is optional.</p></div>
+      </div>
+      <div class="card">
+        <img src="img/sales-airtable-sync.png" alt="Sales to Airtable sync workflow: Stripe or Gumroad webhook, normalize, upsert Airtable, daily totals, Slack or email" loading="lazy">
+        <div class="body"><h3>Stripe / Gumroad → Airtable sync</h3><p>Each sale upserts a customer and an order, so retries don't create duplicates. Every morning you get a revenue summary by product and source in Slack or email. Failures send an alert instead of failing silently.</p></div>
+      </div>
+      <div class="card">
+        <img src="img/appointment-reminders.png" alt="Appointment reminders workflow: calendar, SMS and email reminders, no-show follow-up, review request" loading="lazy">
+        <div class="body"><h3>Appointment reminders</h3><p>Google Calendar appointments get SMS and email reminders at about 24 hours and 2 hours out. No-shows get a rebook message, attended visits get a review request, and STOP and YES replies are handled.</p></div>
+      </div>
+    </div>
+    <ul class="checks" style="margin-top:28px">
+      <li><strong>Setup guide (PDF, 10 pages).</strong> Covers creating each credential (OpenAI, Gmail, Google Calendar and Sheets, Airtable, Slack, Twilio, SMTP, Stripe and Gumroad webhooks), importing, per-workflow settings, customization tips and a troubleshooting table.</li>
+      <li><strong>Fictional sample data</strong> for every workflow, plus curl commands, so you can test before touching real customers.</li>
+      <li>10 workflow files in 4 folders. No API keys are included; every credential is a placeholder you replace with your own.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap grid">
+    <div>
+      <h2>Who it's for</h2>
+      <ul class="checks">
+        <li>Small business owners and operators who already use (or want to try) n8n and would rather start from a working flow than a blank canvas</li>
+        <li>Freelancers and agencies who want a tested starting point for common client requests</li>
+        <li>Clinics, studios and service businesses that book appointments and send reminders</li>
+      </ul>
+    </div>
+    <div>
+      <h2>What you need</h2>
+      <ul class="checks">
+        <li>n8n, either Cloud or self-hosted (tested on 2.49.8)</li>
+        <li>Accounts only for the workflows you use: OpenAI, Airtable, Slack, Google, Twilio, an SMTP mailbox, Stripe or Gumroad</li>
+        <li>About an hour per workflow to connect credentials and run the sample tests</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Honest notes</h2>
+    <p class="note">These are <strong>demo builds with fictional sample data, not client results</strong>. Before packaging, each workflow was imported and executed in n8n with the sample data, with the third-party services stood in by test doubles, and the bugs that turned up were fixed. Run your own test with your accounts before going live.</p>
+  </div>
+</section>
+
+<section class="alt faq">
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <h3>Do I need to know how to code?</h3>
+    <p>No. You'll edit node settings in the n8n editor. A few Code nodes are included, and you can change their wording if you want, but you don't have to.</p>
+    <h3>Will it work on n8n Cloud?</h3>
+    <p>Yes. Import the JSON files from the Workflows menu.</p>
+    <h3>What do the AI steps cost to run?</h3>
+    <p>It depends on your volume and model. The default <code>gpt-4o-mini</code> costs a fraction of a cent per email or lead at typical lengths.</p>
+    <h3>Can I use it for clients?</h3>
+    <p>Yes, you can use and modify the workflows for your own business and for client builds. Please don't resell the pack itself.</p>
+  </div>
+</section>
+
+<section class="buy">
+  <div class="wrap">
+    <h2>Get the pack</h2>
+    <p class="big">$29</p>
+    <p>One-time download: 4 workflow folders, sample data and the PDF setup guide.</p>
+    <a class="btn" href="https://buy.stripe.com/dRm00i63j8OG43n2Cu5gc00">Buy the n8n AI Automation Starter Pack</a>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Want it set up for you, or something custom?</h2>
+    <p>I'm Austin Broyles. I build AI agents and n8n automations for small businesses. If you'd rather have a workflow set up or built for you, I offer three fixed-price packages on Fiverr:</p>
+    <table>
+      <tr><th>Package</th><th>Price</th></tr>
+      <tr><td>Starter</td><td>$100</td></tr>
+      <tr><td>Business</td><td>$200</td></tr>
+      <tr><td>Pro</td><td>$300</td></tr>
+    </table>
+    <p>What each package includes is listed on the gig page.</p>
+    <a class="btn secondary" href="https://www.fiverr.com/veriquill" rel="noopener">See the packages on Fiverr</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Austin Broyles · AI agents and n8n automations for small businesses · Sample data in the pack is fictional.</div>
+</footer>
+
+</body>
+</html>
