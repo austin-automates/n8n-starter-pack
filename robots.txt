@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://austin-automates.github.io/n8n-starter-pack/sitemap.xml
