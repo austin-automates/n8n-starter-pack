@@ -4,7 +4,7 @@ Four importable n8n workflows for the repetitive parts of running a small busine
 
 **[Get the pack for $29](https://austin-automates.github.io/n8n-starter-pack/)** · Need it customized? **[Hire me on Fiverr](https://www.fiverr.com/veriquill)**
 
-This repository is the public sales page for the pack (GitHub Pages). The four workflows also have free demo repos you can inspect before buying:
+This repository is the public sales page for the pack (GitHub Pages). There is also a short [operator field report](https://austin-automates.github.io/n8n-starter-pack/field-report/) on how the shop runs. The four workflows also have free demo repos you can inspect before buying:
 
 - [AI lead scoring](https://github.com/austin-automates/n8n-ai-lead-scoring)
 - [AI inbox triage](https://github.com/austin-automates/n8n-ai-inbox-triage)

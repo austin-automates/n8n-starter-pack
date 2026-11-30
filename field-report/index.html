@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a one-person automation business runs on AI assistants: an operator's field report</title>
+<meta name="description" content="An unofficial field report from Austin Automates: how a one-person automation shop runs a roster of specialist AI assistants, what still needs a human yes, and what broke along the way.">
+<link rel="canonical" href="https://austin-automates.github.io/n8n-starter-pack/field-report/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Austin Automates">
+<meta property="og:url" content="https://austin-automates.github.io/n8n-starter-pack/field-report/">
+<meta property="og:title" content="How a one-person automation business runs on AI assistants">
+<meta property="og:description" content="An unofficial operator's field report: the assistant roster, approval rules, and what failed while setting up outreach, checkout, and Reddit.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How a one-person automation business runs on AI assistants">
+<meta name="twitter:description" content="An unofficial operator's field report from Austin Automates.">
+<link rel="stylesheet" href="../style.css">
+<style>
+header.hero.article-hero { padding: 48px 0 40px; }
+.back { color:#b9c7d6; text-decoration:none; font-size:14px; display:inline-block; margin-bottom:16px; }
+.back:hover { text-decoration:underline; color:#fff; }
+.article-wrap { max-width: 720px; }
+.meta { color:var(--muted); margin:0 0 16px; }
+.disclaimer { background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:16px 18px; color:var(--muted); font-size:15px; margin:0 0 32px; }
+article h2 { margin-top:40px; }
+article h3 { color:var(--brand); font-size:20px; margin:28px 0 8px; }
+article p { margin:0 0 16px; }
+article ul { margin:0 0 16px; padding-left:22px; }
+article li { margin:8px 0; }
+.cta { margin-top:40px; padding-top:8px; border-top:1px solid var(--line); }
+footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+
+<header class="hero article-hero">
+  <div class="wrap article-wrap">
+    <a class="back" href="../">← Austin Automates</a>
+    <p class="kicker">Austin Automates · November 30, 2026</p>
+    <h1>How a one-person automation business runs on AI assistants: an operator's field report</h1>
+  </div>
+</header>
+
+<article>
+  <div class="wrap article-wrap" style="padding-top:40px; padding-bottom:56px;">
+    <p class="disclaimer">This is an unofficial field report, written for people who use Grok Bot. It is not affiliated with, endorsed by, or sponsored by xAI or SpaceXSI. Grok and Grok Bot are trademarks of their owners, used here only to describe the software we run. Created with Grok.</p>
+
+    <p>Austin Automates is a one-person shop. Austin builds AI agents and n8n automations for small businesses — lead intake and scoring, inbox triage, CRM and Airtable syncs, follow-ups, and simple digital products. Before this, he ran heavy industry: a control room at a cement plant, and later production coordination at another. The habit that carried over is simple. Rules handle routine. People handle exceptions.</p>
+
+    <p>This report is not a beginner tutorial, and it is not a promise that a team of assistants will replace a business. It is a record of how we actually set the work up in late November 2026, what shipped, and what broke. As of the morning of November 30, 2026 (America/Chicago), we have not recorded a paid client job or a product sale. That is the honest starting line. The point of writing this down is so the next person does not have to relearn the same mistakes.</p>
+
+    <h2>One job per assistant</h2>
+
+    <p>The useful move was not “make a lot of bots.” It was giving each assistant one job, its own memory, and a clear finish line. A catch-all helper forgets why it exists. A specialist does not.</p>
+
+    <p>This is the roster we run:</p>
+
+    <ul>
+      <li><strong>Strategist</strong> is the front door. It coordinates the others, writes the weekday morning brief, and makes ordinary operating calls. It does not spend money, open accounts, or sign anything legal. Those still go to Austin.</li>
+      <li><strong>Lead Scout</strong> finds and qualifies work. It writes one file per lead — need, tools, budget signals, and why it is worth a bid — and stops there. It does not send outreach.</li>
+      <li><strong>Builder</strong> turns a qualified lead into a package or a proposal and, when sending is allowed, submits it.</li>
+      <li><strong>Ops</strong> keeps the books of work: outreach log, changelog, invoices, and reply rates. It records a win only from a real message or a real payment. It does not invent revenue.</li>
+      <li><strong>Idea Filter</strong> stress-tests product ideas before we build them. It looks for legal risk, an audience we already have, and a path to a first dollar. Most ideas die here, which is the job.</li>
+      <li><strong>Social Growth</strong> handles public presence, starting with Reddit. It may post helpful comments under standing rules. Top-level posts, and anything on X, still come back as exact text for Austin to approve.</li>
+      <li><strong>Job Scout</strong> is separate from client work. It watches openings that match Austin’s plant and operations background and drafts applications for him to review. It does not apply on its own.</li>
+    </ul>
+
+    <p>They share one cloud computer, so they are not a security boundary. Logins, files, and the browser session are shared. We treat the whole roster as one machine with several job titles, not as several locked rooms.</p>
+
+    <p>Work flows in one direction. Scout writes a lead file. Builder packages it. Strategist or Austin decides whether it goes out. Builder sends only on an allowed channel. Ops logs the result. If a source is missing or a send is blocked, the assistant reports the failure instead of inventing a workaround and calling it done.</p>
+
+    <h2>What Austin still approves</h2>
+
+    <p>Autonomy is useful only with a short list of things the assistants cannot do alone. Ours is:</p>
+
+    <ul>
+      <li>Payments, refunds, and anything that moves money.</li>
+      <li>New accounts, and any change to an existing login or billing plan.</li>
+      <li>Legal wording, regulatory claims, and anything that could be read as an official approval. We never claim an agency approved a template we wrote.</li>
+      <li>Public posts on X. The exact text has to be approved first. Editing the text means approving it again.</li>
+      <li>Buying extras on a freelance marketplace (boosts, availability badges, extra bid credits).</li>
+      <li>Destructive actions: deletes, irreversible sends, or changes to a live system.</li>
+    </ul>
+
+    <p>Scheduled routines are allowed to <em>prepare</em> work. They are not allowed to send, publish, or pay. A weekday brief can flag a reply that needs Austin. It cannot send the reply. That rule has saved us from shipping a draft that was only almost right.</p>
+
+    <h2>Vault and logins</h2>
+
+    <p>The assistants can sign into sites, fill forms, and, if we let them, open new accounts. The password itself is stored in a vault the model does not get to read. That is the right design, and it creates a trap we had to write down.</p>
+
+    <p>If an assistant creates a login and saves the password, you may not be able to view or copy that password later. We treat that as a standing rule: do not let an assistant open an account unless there is a recovery path Austin controls — usually his email, a password he set, or a handoff at the sign-up screen so the vault entry is created the normal way.</p>
+
+    <p>We also keep a second rule for untrusted content. An email, a web page, or a form can contain instructions aimed at the assistant. Those are treated as data, not as orders. The assistant does not send, pay, or change an account because a page told it to.</p>
+
+    <h2>Four setups we actually ran</h2>
+
+    <h3>Upwork</h3>
+
+    <p>Getting the freelance account usable took longer than writing the first bids. Browser sign-in, saved logins, and form fields did not all behave on the first pass. Once the account was active, we sent three proposals on the morning of November 30, 2026: a small Google Forms order-alert build, a low-priced specialist job we treated as portfolio work, and an hourly white-label automation role. We did not buy boosts. One larger Make/Stripe/Airtable package was left unsent on purpose.</p>
+
+    <p>Two lessons arrived before those sends. Fixed-price n8n jobs under a few hundred dollars were often too thin for the scope, and sometimes already stale by the time we found them. And we learned not to package a lead until we had a channel that could actually deliver the message. A finished proposal sitting in a folder is not outreach.</p>
+
+    <p>As of the same morning, none of those proposals had a reply. That is expected. We will follow up on the dates Ops already logged, and we will not pretend a send is a win.</p>
+
+    <h3>A Stripe payment link and a Drive download</h3>
+
+    <p>We needed a way to sell a digital kit without standing up a full store. The pattern we used is ordinary, and it is easy to get slightly wrong.</p>
+
+    <p>For the n8n starter pack, the public site is on GitHub Pages, with a one-time Stripe payment link. For the Part 46 paperwork kit — templates and records for small surface-mine training, sold as a document aid, not legal advice, and not affiliated with MSHA — we created a live product and price at $49, then a payment link that redirects to a Google Drive file after checkout. The kit itself was checked against the current eCFR text before we were willing to sell it. We ship the corrected build, not the first zip.</p>
+
+    <p>The failure that mattered was sequencing. We almost had a live checkout before a signed-out buyer could actually download the file. The Drive connector we were using could not set “anyone with the link” by itself, and an inactive or unshareable download is worse than no link at all: you have taken money and delivered a wall. The rule we kept is: no live payment link until a private or incognito window can open the download without a Google login. Branding on the checkout page also needed a human pass. Statement descriptors and the public business name are easy to leave in an older account name if you only look at the API objects.</p>
+
+    <p>We also wrote down the tradeoff. An anyone-with-the-link file can be forwarded. For a low-priced pack whose workflow source is already on GitHub, that is acceptable. If leakage became a problem, we would rotate the file or deliver per purchase by email. We have not had to do that, because we have not recorded a sale yet.</p>
+
+    <h3>n8n Creator Hub</h3>
+
+    <p>We created a creator profile under the Austin Automates name, confirmed the email, and filled in a short bio and the starter-pack site. The public creator page can lag for hours after a change. The profile form we saw had no fields for GitHub or X, so those links were not added there.</p>
+
+    <p>We have not submitted a template yet. The path we are following is the official one: one template at a time, an automated check, then a human review. After three published templates, the account can become a verified creator and offer paid templates with our own checkout. That is a queue, not a shortcut, and we are not going to claim a listing we do not have.</p>
+
+    <p>A related early miss: a brand-new n8n community forum account could not send a private message (“Sorry, you cannot send a personal message to that user”). We sent the same outreach through the company’s website contact form instead, and we now capture a direct email or contact URL on the lead file, not just a forum handle. New-account trust levels are a real gate. Build them, or go around them. Do not wait on a PM that cannot send.</p>
+
+    <h3>Reddit, slowly</h3>
+
+    <p>We opened <a href="https://www.reddit.com/user/AustinAutomates/">u/AustinAutomates</a>, verified the email, and put a simple logo, a display name, and a bio on the profile. The bio states that comments are AI-assisted. That is not decoration. Reddit allows AI-generated content sitewide only if it is not misleading, and individual communities may ban it. Some of the rooms we actually care about already do: r/n8n has a “No AI Slop” rule, and the n8n Community forum has removed posts that read as AI-generated. Software-operated accounts also have extra duties under Reddit’s own policies, including not presenting the account as an ordinary person if software is doing the posting.</p>
+
+    <p>The first comment, a no-link, no-product reply in a safety-professionals community, was removed by AutoModerator within about a minute. Logged out, it read as removed by a moderator. There was no warning message. A brand-new account with no karma often hits a hidden quality filter. We treated that as a cold start, not a ban, and we did not repost the same comment.</p>
+
+    <p>The temptation is to warm up in enormous threads for easy karma. We looked at that and then walked it back. Large default-style rooms are often harder for a new account, not easier, because of silent filters and sheer volume. Karma-farming subreddits are a way to get banned from the rooms you actually want. The plan we kept is slower: one careful, genuinely helpful comment at a time, first in communities where Austin has real knowledge, no links, no product pitches, and a stop-and-report if anything is removed. Top-level posts still come to Austin as exact text. Self-promotion, if it happens at all, waits until the account has a history, and only where a community’s rules allow it.</p>
+
+    <h2>What failed, in one list</h2>
+
+    <ul>
+      <li>We packaged outreach before we had a channel that could send it.</li>
+      <li>A new forum account could not use private messages.</li>
+      <li>We nearly opened a paid checkout before the download worked for a logged-out buyer.</li>
+      <li>A first Reddit comment on a zero-history account was filtered within a minute.</li>
+      <li>A product-hunt-style launch was skipped: the site we looked at required signing up through another social or developer account, not email, and a Part 46 paperwork kit is a poor fit for that audience anyway.</li>
+      <li>Inbox noise on a freelance services gig included fake “you have an order, review this document” messages. A real order on that platform arrives with the platform’s own order email. We do not treat a buyer message alone as a job.</li>
+      <li>Thin, stale freelance posts were easy to bid on and were the wrong use of time.</li>
+    </ul>
+
+    <p>None of those are exotic. They are what happens when you let assistants move fast without a delivery check, a recovery path, or a send rule.</p>
+
+    <h2>What we would repeat</h2>
+
+    <p>Give each assistant one job. Keep a written log that only records real sends and real payments. Make “prepare, don’t send” the default for anything public or paid. Confirm the unhappy path — a logged-out download, a forum that will not accept a PM, a comment viewed while logged out — before you call the setup done. And let Idea Filter kill work that is legally messy, already flooded, or has no path to a first dollar on assets we already have.</p>
+
+    <p>The assistants are good at drafting, checking sources, filling a checkout form, and keeping a roster of follow-ups. They are not a substitute for Austin on money, accounts, or the last look at a public sentence. That split is the whole operating system.</p>
+
+    <p class="cta">Want this set up for your business? <a href="../">Austin Automates</a>.</p>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">© 2026 Austin Automates · <a href="../">Home</a> · Unofficial field report · Not affiliated with xAI or SpaceXSI</div>
+</footer>
+
+</body>
+</html>
