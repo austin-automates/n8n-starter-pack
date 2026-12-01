@@ -2,7 +2,7 @@
 
 Four importable n8n workflows for the repetitive parts of running a small business: lead intake, inbox triage, sales tracking, and appointment reminders.
 
-**[Get the pack for $29](https://austin-automates.github.io/n8n-starter-pack/)** · Need it customized? **[Hire me on Fiverr](https://www.fiverr.com/veriquill)**
+**[Get the pack for $29](https://austin-automates.github.io/n8n-starter-pack/)** · Need it built for you? **[48-hour n8n automation on Upwork](https://www.upwork.com/services/product/development-it-a-custom-n8n-automation-built-and-tested-in-48-hours-2127469417123717693)**
 
 This repository is the public sales page for the pack (GitHub Pages). There is also a short [operator field report](https://austin-automates.github.io/n8n-starter-pack/field-report/) on how the shop runs. The four workflows also have free demo repos you can inspect before buying:
 
@@ -23,4 +23,4 @@ These are demo builds with fictional sample data, not client results. No API key
 
 ## Author
 
-Austin Broyles — I build AI agents and n8n automations for small businesses. Quad Cities, remote.
+Austin Automates (Austin) builds AI agents and n8n automations for small businesses. Quad Cities, remote. Contact: zr3r485k@mail.grokbot.com. Digital products carry a 14-day money-back guarantee.
